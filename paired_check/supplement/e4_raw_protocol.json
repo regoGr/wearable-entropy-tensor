@@ -1,0 +1,85 @@
+{
+  "scope": "Participant-level comparisons of waveform, detected pulse intervals and device-reported intervals on a common 60-second grid.",
+  "datasets": {
+    "UNIVERSE": [
+      "UNIVERSE_UN_101_to_UN_112.zip",
+      "UNIVERSE_UN_113_to_UN_124.zip"
+    ],
+    "Wearable Exam Stress": [
+      "wearable-exam-stress_1.0.0.zip"
+    ],
+    "GalaxyPPG": [
+      "GalaxyPPG.zip"
+    ],
+    "Nurse Stress": [
+      "Stress_dataset.zip"
+    ]
+  },
+  "sources_expected": {
+    "UNIVERSE": 24,
+    "Wearable Exam Stress": 10,
+    "GalaxyPPG": 24,
+    "Nurse Stress": 15
+  },
+  "selection": "Every exported E4 BVP session with at least one complete 60-second window. Use the Raw directories in both UNIVERSE contexts. Include waveform minutes even if interval exports are missing.",
+  "source_unit": "Participant. Process sessions in order of blood volume pulse (BVP) timestamps. For identical start times use the longest file first and break residual ties by path. Exclude windows that overlap an earlier session. Do not bridge sessions.",
+  "grid": {
+    "seconds": 60,
+    "step": 60,
+    "start": "first native BVP sample per contiguous session segment",
+    "boundary": "half-open [left,right); both endpoints of an interval must be in the window",
+    "minimum_native_run_samples": 3840
+  },
+  "waveform": {
+    "native_hz": 64,
+    "analysis_hz": 25,
+    "resample": "SciPy resample_poly(25,64), Kaiser beta 5, zero extension per complete minute",
+    "technical": "all 3840 native values finite and positive wave amplitude span"
+  },
+  "detector": {
+    "input_hz": 64,
+    "low_hz": 0.5,
+    "high_hz": 8,
+    "butterworth_order": 4,
+    "filter": "SOS zero phase per finite continuous native run",
+    "separation_s": 0.3,
+    "prominence_sd": 0.3,
+    "minimum_run_s": 3
+  },
+  "export": {
+    "orientation": "value is the interval ending at its event timestamp, checked from exact-adjacency counts of all usable exports before estimating PE",
+    "standard": "relative seconds to initial E4 timestamp",
+    "galaxy": "absolute microseconds with duration in microseconds",
+    "invalid_clock": "disjoint finite event range vs complete session support is unknown, not in confirmed paired denominator"
+  },
+  "entropy": {
+    "method": "normalized PE, order 3, lag 1, stable ties, natural logarithm divided by ln(6)",
+    "min_patterns": 30,
+    "interval_tolerance_s": 0.015626,
+    "template_rule": "Three consecutively represented intervals; forbid bridges if endpoints do not touch within one native sample. Exclude nonfinite values from a template."
+  },
+  "interval_gate": {
+    "bounds_s": [
+      0.3,
+      2
+    ],
+    "coverage_main": 0.8,
+    "sensitivity_coverages": [
+      0.6,
+      0.9
+    ],
+    "coverage_units": "interval support as a fraction of 60 s, using the union of intervals with valid spans wholly inside the window",
+    "other": "All candidate intervals must have valid durations and no overlap beyond tolerance. Technical support thresholds are analytical design settings, no clinical calibration."
+  },
+  "estimands": [
+    "Each participant's eligible fraction of full waveform-grid minutes, then mean across participants",
+    "Conditional fraction among observed minutes",
+    "Matched intervals both/detector only/export only/neither, clock-unknown separate",
+    "Per-participant paired difference in common-grid fractions, 95% percentile bootstrap of participants"
+  ],
+  "resampling": {
+    "replicates": 2000,
+    "seed": 20261208
+  },
+  "notes": "The analysis assesses eligibility and feature values. It does not evaluate clinical performance."
+}

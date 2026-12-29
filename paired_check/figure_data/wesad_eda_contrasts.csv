@@ -1,0 +1,4 @@
+representation,n_paired_sources,n_baseline_windows,n_stress_windows,mean_stress_minus_baseline,ci_low,ci_high,confidence_replicates,seed,reported_ci_low,reported_ci_high
+Raw electrodermal activity,15,284,160,-0.04308102708164083,-0.06855309559773934,-0.01997196604231875,2000,20261208,-0.07,-0.019
+Task-local tonic component,15,284,160,0.07254295124355245,0.02105244493932758,0.1191423128057058,2000,20261208,0.022,0.12
+Task-local residual,15,284,160,-0.0718895701869142,-0.10093191794866521,-0.0459137910918011,2000,20261208,-0.102,-0.046

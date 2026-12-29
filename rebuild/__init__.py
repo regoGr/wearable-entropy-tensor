@@ -1,0 +1,1 @@
+"""Construct a condition-level entropy tensor from locally obtained recordings."""

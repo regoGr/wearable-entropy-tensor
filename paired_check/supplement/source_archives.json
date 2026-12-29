@@ -1,0 +1,32 @@
+{
+  "butqdb_1.0.0.zip": {
+    "source": "https://physionet.org/content/butqdb/1.0.0/",
+    "bytes": 2394096389,
+    "sha256": "a7089e68e971a2eff65c7c255a6b8440da420a7924c9a24767ee162ade2901df"
+  },
+  "UNIVERSE_UN_101_to_UN_112.zip": {
+    "source": "https://zenodo.org/records/10371068",
+    "bytes": 10215721272,
+    "sha256": "70eafc15853aa7a4f98326faf3d31094fafe7be341e8c1c2732b9a0b11383d6d"
+  },
+  "UNIVERSE_UN_113_to_UN_124.zip": {
+    "source": "https://zenodo.org/records/10371068",
+    "bytes": 10071192445,
+    "sha256": "f66be8c6c67e7923faf395005128529f83946bc6186c425482d38930d0627607"
+  },
+  "wearable-exam-stress_1.0.0.zip": {
+    "source": "https://physionet.org/content/wearable-exam-stress/1.0.0/",
+    "bytes": 85968624,
+    "sha256": "f9c0e488054d8653ba7c69177891359016ffc4b4946b376b022ce864bc257e58"
+  },
+  "GalaxyPPG.zip": {
+    "source": "https://zenodo.org/records/14635823",
+    "bytes": 481594233,
+    "sha256": "3f69385eb9955dc239800bd87c0a51c12e545f16d9de4ef9572589bf41523975"
+  },
+  "Stress_dataset.zip": {
+    "source": "https://doi.org/10.5061/dryad.5hqbzkh6f",
+    "bytes": 1156939542,
+    "sha256": "86e7146cbb124f9b5e37bc5bd8fa63f8786379dfdb10dfc9fdc5fd6c41e63407"
+  }
+}

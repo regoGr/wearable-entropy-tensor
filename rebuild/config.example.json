@@ -1,0 +1,92 @@
+{
+  "data_dir": "INSERT YOUR DATA DIRECTORY HERE",
+  "output_dir": "INSERT YOUR OUTPUT DIRECTORY HERE",
+  "datasets": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261116,
+  "seed": 20261006,
+  "files": {
+    "1": [
+      "01_bidmc_1.0.0.zip"
+    ],
+    "2": [
+      "02_wfppg.zip"
+    ],
+    "3": [
+      "03_wearable.zip"
+    ],
+    "4": [
+      "04_wesad.zip"
+    ],
+    "5": [
+      "05_butqdb_1.0.0.zip"
+    ],
+    "6": [
+      "06_nstdb_1.0.0.zip"
+    ],
+    "7": [
+      "07_PTT_PPG_1.1.0.zip"
+    ],
+    "8": [
+      "08_scientisst-move-biosignals_1.0.1.zip"
+    ],
+    "9": [
+      "09_EDABE.zip"
+    ],
+    "10": [
+      "10_MARSH.rar"
+    ],
+    "11": [
+      "11_QoL_Stress.zip"
+    ],
+    "12": [
+      "12_UNIVERSE_UN_101_to_UN_112.zip",
+      "12_UNIVERSE_UN_113_to_UN_124.zip"
+    ],
+    "13": [
+      "13_wearable-exam-stress_1.0.0.zip"
+    ],
+    "14": [
+      "14_PPG_DaLiA.zip"
+    ],
+    "15": [
+      "15_GalaxyPPG.zip"
+    ],
+    "16": [
+      "16_WildPPG_HF_subset.zip"
+    ],
+    "17": [
+      "17_RELAXDataset.zip"
+    ],
+    "18": [
+      "18_Stress_dataset.zip"
+    ],
+    "19": [
+      "19_BlueGreenPPG.rar"
+    ],
+    "20": [
+      "20_YAAD_original.zip"
+    ]
+  }
+}

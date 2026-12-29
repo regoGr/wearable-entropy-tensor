@@ -1,0 +1,1064 @@
+{
+  "schema": "entropy-tensor/1",
+  "theta": [
+    "analysis_cohort",
+    "duration",
+    "variant",
+    "snr_db",
+    "scale"
+  ],
+  "coordinates": [
+    "i",
+    "j",
+    "k"
+  ],
+  "axes": {
+    "datasets": [
+      {
+        "i": 1,
+        "id": "01_BIDMC",
+        "name": "BIDMC",
+        "repository": "https://physionet.org/content/bidmc/1.0.0/",
+        "descriptive": false
+      },
+      {
+        "i": 2,
+        "id": "02_WF_PPG",
+        "name": "WF-PPG",
+        "repository": "https://springernature.figshare.com/articles/dataset/WF-PPG_A_Wrist-finger_Dual-Channel_Dataset_for_Studying_the_Impact_of_Contact_Pressure_on_PPG_Morphology/27011998",
+        "descriptive": false
+      },
+      {
+        "i": 3,
+        "id": "03_Wearable_Device",
+        "name": "Wearable Device",
+        "repository": "https://physionet.org/content/wearable-device-dataset/1.0.1/",
+        "descriptive": false
+      },
+      {
+        "i": 4,
+        "id": "04_WESAD",
+        "name": "WESAD",
+        "repository": "https://archive.ics.uci.edu/dataset/465/wesad+wearable+stress+and+affect+detection",
+        "descriptive": false
+      },
+      {
+        "i": 5,
+        "id": "05_BUTQDB",
+        "name": "BUT QDB",
+        "repository": "https://physionet.org/content/butqdb/1.0.0/",
+        "descriptive": false
+      },
+      {
+        "i": 6,
+        "id": "06_NSTDB",
+        "name": "MIT-BIH NSTDB",
+        "repository": "https://physionet.org/content/nstdb/1.0.0/",
+        "descriptive": false
+      },
+      {
+        "i": 7,
+        "id": "07_PTT_PPG",
+        "name": "PTT PPG",
+        "repository": "https://physionet.org/content/pulse-transit-time-ppg/1.1.0/",
+        "descriptive": false
+      },
+      {
+        "i": 8,
+        "id": "08_ScientISST_MOVE",
+        "name": "ScientISST MOVE",
+        "repository": "https://physionet.org/content/scientisst-move-biosignals/1.0.1/",
+        "descriptive": false
+      },
+      {
+        "i": 9,
+        "id": "09_EDABE",
+        "name": "EDABE",
+        "repository": "https://data.mendeley.com/datasets/w8fxrg4pv5/2",
+        "descriptive": false
+      },
+      {
+        "i": 10,
+        "id": "10_MARSH",
+        "name": "MARSH",
+        "repository": "https://zenodo.org/records/3673924",
+        "descriptive": false
+      },
+      {
+        "i": 11,
+        "id": "11_QoL_Stress",
+        "name": "QoL Stress",
+        "repository": "https://zenodo.org/records/20757481",
+        "descriptive": false
+      },
+      {
+        "i": 12,
+        "id": "12_UNIVERSE",
+        "name": "UNIVERSE",
+        "repository": "https://zenodo.org/records/10371068",
+        "descriptive": false
+      },
+      {
+        "i": 13,
+        "id": "13_Exam_Stress",
+        "name": "Wearable Exam Stress",
+        "repository": "https://physionet.org/content/wearable-exam-stress/1.0.0/",
+        "descriptive": false
+      },
+      {
+        "i": 14,
+        "id": "14_PPG_DaLiA",
+        "name": "PPG-DaLiA",
+        "repository": "https://archive.ics.uci.edu/dataset/495/ppg+dalia",
+        "descriptive": false
+      },
+      {
+        "i": 15,
+        "id": "15_GalaxyPPG",
+        "name": "GalaxyPPG",
+        "repository": "https://zenodo.org/records/14635823",
+        "descriptive": false
+      },
+      {
+        "i": 16,
+        "id": "16_WildPPG_HF_subset",
+        "name": "WildPPG · Hugging Face subset",
+        "repository": "https://huggingface.co/datasets/eth-siplab/WildPPG",
+        "descriptive": false
+      },
+      {
+        "i": 17,
+        "id": "17_RELAX",
+        "name": "RELAX",
+        "repository": "https://zenodo.org/records/20701999",
+        "descriptive": false
+      },
+      {
+        "i": 18,
+        "id": "18_Nurse_Stress",
+        "name": "Nurse Stress",
+        "repository": "https://doi.org/10.5061/dryad.5hqbzkh6f",
+        "descriptive": false
+      },
+      {
+        "i": 19,
+        "id": "19_BlueGreenPPG",
+        "name": "BlueGreenPPG",
+        "repository": "https://data.mendeley.com/datasets/6m8kmdv8ys/1",
+        "descriptive": false
+      },
+      {
+        "i": 20,
+        "id": "20_YAAD",
+        "name": "YAAD",
+        "repository": "https://repository.adu.ac.ae/items/a4c46c7b-6dc4-4269-aa6e-54073d8aa695/full",
+        "descriptive": false
+      },
+      {
+        "i": 21,
+        "id": "21_Mood",
+        "name": "psychological_state_dataset",
+        "repository": "https://www.kaggle.com/datasets/ziya07/psychological-state-identification-dataset",
+        "descriptive": true
+      }
+    ],
+    "sensors": [
+      {
+        "j": 1,
+        "idea_id": "ECG",
+        "representation": "ECG_chest_interval",
+        "idea": "ECG electrodes",
+        "label": "Chest ECG · intervals"
+      },
+      {
+        "j": 2,
+        "idea_id": "ECG",
+        "representation": "ECG_clock128_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG, assumed rate of 128 Hz · intervals"
+      },
+      {
+        "j": 3,
+        "idea_id": "ECG",
+        "representation": "ECG_clock128_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG, assumed rate of 128 Hz · waveform at 25 Hz"
+      },
+      {
+        "j": 4,
+        "idea_id": "ECG",
+        "representation": "ECG_clock256_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG, assumed rate of 256 Hz · intervals"
+      },
+      {
+        "j": 5,
+        "idea_id": "ECG",
+        "representation": "ECG_clock256_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG, assumed rate of 256 Hz · waveform at 25 Hz"
+      },
+      {
+        "j": 6,
+        "idea_id": "ECG",
+        "representation": "ECG_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG · intervals"
+      },
+      {
+        "j": 7,
+        "idea_id": "ECG",
+        "representation": "ECG_provided_annotation_index",
+        "idea": "ECG electrodes",
+        "label": "ECG · supplied annotation indices"
+      },
+      {
+        "j": 8,
+        "idea_id": "ECG",
+        "representation": "ECG_provided_sample_index",
+        "idea": "ECG electrodes",
+        "label": "ECG · values by sample index"
+      },
+      {
+        "j": 9,
+        "idea_id": "ECG",
+        "representation": "ECG_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG · waveform at 25 Hz"
+      },
+      {
+        "j": 10,
+        "idea_id": "ECG",
+        "representation": "MLII_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG, lead MLII · intervals"
+      },
+      {
+        "j": 11,
+        "idea_id": "ECG",
+        "representation": "MLII_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG, lead MLII · waveform at 25 Hz"
+      },
+      {
+        "j": 12,
+        "idea_id": "ECG",
+        "representation": "PolarH10_ECG_interval",
+        "idea": "ECG electrodes",
+        "label": "Polar H10, ECG · intervals"
+      },
+      {
+        "j": 13,
+        "idea_id": "ECG",
+        "representation": "PolarH10_ECG_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "Polar H10, ECG · waveform at 25 Hz"
+      },
+      {
+        "j": 14,
+        "idea_id": "ECG",
+        "representation": "PolarH10_vendor_IBI_interval",
+        "idea": "ECG electrodes",
+        "label": "Polar H10 · device-reported interbeat intervals (IBI)"
+      },
+      {
+        "j": 15,
+        "idea_id": "ECG",
+        "representation": "V1_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG, lead V1 · intervals"
+      },
+      {
+        "j": 16,
+        "idea_id": "ECG",
+        "representation": "V1_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG, lead V1 · waveform at 25 Hz"
+      },
+      {
+        "j": 17,
+        "idea_id": "ECG",
+        "representation": "chest_ECG_interval",
+        "idea": "ECG electrodes",
+        "label": "Chest ECG · intervals"
+      },
+      {
+        "j": 18,
+        "idea_id": "ECG",
+        "representation": "chest_ECG_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "Chest ECG · waveform at 25 Hz"
+      },
+      {
+        "j": 19,
+        "idea_id": "ECG",
+        "representation": "ecg:dry_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG, dry electrodes · intervals"
+      },
+      {
+        "j": 20,
+        "idea_id": "ECG",
+        "representation": "ecg:dry_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG, dry electrodes · waveform at 25 Hz"
+      },
+      {
+        "j": 21,
+        "idea_id": "ECG",
+        "representation": "ecg:gel_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG, gel electrodes · intervals"
+      },
+      {
+        "j": 22,
+        "idea_id": "ECG",
+        "representation": "ecg:gel_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG, gel electrodes · waveform at 25 Hz"
+      },
+      {
+        "j": 23,
+        "idea_id": "ECG",
+        "representation": "ecg_interval",
+        "idea": "ECG electrodes",
+        "label": "ECG · intervals"
+      },
+      {
+        "j": 24,
+        "idea_id": "ECG",
+        "representation": "ecg_wave_25Hz",
+        "idea": "ECG electrodes",
+        "label": "ECG · waveform at 25 Hz"
+      },
+      {
+        "j": 25,
+        "idea_id": "ECG",
+        "representation": "provided_column01_ECG_interval",
+        "idea": "ECG electrodes",
+        "label": "Cleaned intervals · column 01 (ECG)"
+      },
+      {
+        "j": 26,
+        "idea_id": "ECG",
+        "representation": "reference_ECG_RR_interval",
+        "idea": "ECG electrodes",
+        "label": "Published reference RR intervals"
+      },
+      {
+        "j": 27,
+        "idea_id": "EDA",
+        "representation": "E4_EDA_raw_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Empatica E4, EDA · raw series at 4 Hz"
+      },
+      {
+        "j": 28,
+        "idea_id": "EDA",
+        "representation": "E4_EDA_residual_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Empatica E4, EDA · residual component at 4 Hz"
+      },
+      {
+        "j": 29,
+        "idea_id": "EDA",
+        "representation": "E4_EDA_tonic_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Empatica E4, EDA · tonic component at 4 Hz"
+      },
+      {
+        "j": 30,
+        "idea_id": "EDA",
+        "representation": "EDA_expert_reconstruction_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA · expert reconstruction at 4 Hz"
+      },
+      {
+        "j": 31,
+        "idea_id": "EDA",
+        "representation": "EDA_export_observation_index",
+        "idea": "EDA electrodes",
+        "label": "EDA · sequence of exported observations"
+      },
+      {
+        "j": 32,
+        "idea_id": "EDA",
+        "representation": "EDA_phasic_task_local",
+        "idea": "EDA electrodes",
+        "label": "EDA · within-task residual component"
+      },
+      {
+        "j": 33,
+        "idea_id": "EDA",
+        "representation": "EDA_provided_sample_index",
+        "idea": "EDA electrodes",
+        "label": "EDA · values by sample index"
+      },
+      {
+        "j": 34,
+        "idea_id": "EDA",
+        "representation": "EDA_raw",
+        "idea": "EDA electrodes",
+        "label": "EDA · raw series"
+      },
+      {
+        "j": 35,
+        "idea_id": "EDA",
+        "representation": "EDA_raw_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA · raw series at 4 Hz"
+      },
+      {
+        "j": 36,
+        "idea_id": "EDA",
+        "representation": "EDA_residual_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA · residual component at 4 Hz"
+      },
+      {
+        "j": 37,
+        "idea_id": "EDA",
+        "representation": "EDA_tonic_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA · tonic component at 4 Hz"
+      },
+      {
+        "j": 38,
+        "idea_id": "EDA",
+        "representation": "EDA_tonic_task_local",
+        "idea": "EDA electrodes",
+        "label": "EDA · within-task tonic component"
+      },
+      {
+        "j": 39,
+        "idea_id": "EDA",
+        "representation": "GSR_raw_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Electrodermal channel · raw series at 4 Hz"
+      },
+      {
+        "j": 40,
+        "idea_id": "EDA",
+        "representation": "GSR_residual_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Electrodermal channel · residual component at 4 Hz"
+      },
+      {
+        "j": 41,
+        "idea_id": "EDA",
+        "representation": "GSR_tonic_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Electrodermal channel · tonic component at 4 Hz"
+      },
+      {
+        "j": 42,
+        "idea_id": "EDA",
+        "representation": "eda:dry_raw_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA, dry electrodes · raw series at 4 Hz"
+      },
+      {
+        "j": 43,
+        "idea_id": "EDA",
+        "representation": "eda:dry_residual_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA, dry electrodes · residual component at 4 Hz"
+      },
+      {
+        "j": 44,
+        "idea_id": "EDA",
+        "representation": "eda:dry_tonic_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA, dry electrodes · tonic component at 4 Hz"
+      },
+      {
+        "j": 45,
+        "idea_id": "EDA",
+        "representation": "eda:gel_raw_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA, gel electrodes · raw series at 4 Hz"
+      },
+      {
+        "j": 46,
+        "idea_id": "EDA",
+        "representation": "eda:gel_residual_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA, gel electrodes · residual component at 4 Hz"
+      },
+      {
+        "j": 47,
+        "idea_id": "EDA",
+        "representation": "eda:gel_tonic_4Hz",
+        "idea": "EDA electrodes",
+        "label": "EDA, gel electrodes · tonic component at 4 Hz"
+      },
+      {
+        "j": 48,
+        "idea_id": "EDA",
+        "representation": "wrist_EDA_raw_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Wrist EDA · raw series at 4 Hz"
+      },
+      {
+        "j": 49,
+        "idea_id": "EDA",
+        "representation": "wrist_EDA_residual_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Wrist EDA · residual component at 4 Hz"
+      },
+      {
+        "j": 50,
+        "idea_id": "EDA",
+        "representation": "wrist_EDA_tonic_4Hz",
+        "idea": "EDA electrodes",
+        "label": "Wrist EDA · tonic component at 4 Hz"
+      },
+      {
+        "j": 51,
+        "idea_id": "HR",
+        "representation": "vendor_HR_1Hz",
+        "idea": "Exported heart rate",
+        "label": "Device heart rate · 1 Hz grid"
+      },
+      {
+        "j": 52,
+        "idea_id": "HR",
+        "representation": "vendor_HR_1min",
+        "idea": "Exported heart rate",
+        "label": "Device heart rate · one-minute grid"
+      },
+      {
+        "j": 53,
+        "idea_id": "NOISE",
+        "representation": "noise1_wave_25Hz",
+        "idea": "Noise control",
+        "label": "Noise control 1 · waveform at 25 Hz"
+      },
+      {
+        "j": 54,
+        "idea_id": "NOISE",
+        "representation": "noise2_wave_25Hz",
+        "idea": "Noise control",
+        "label": "Noise control 2 · waveform at 25 Hz"
+      },
+      {
+        "j": 55,
+        "idea_id": "PPG",
+        "representation": "Blue_interval",
+        "idea": "Optical pulse sensor",
+        "label": "PPG, blue channel · intervals"
+      },
+      {
+        "j": 56,
+        "idea_id": "PPG",
+        "representation": "Blue_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "PPG, blue channel · waveform at 25 Hz"
+      },
+      {
+        "j": 57,
+        "idea_id": "PPG",
+        "representation": "E4_BVP_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Empatica E4, optical channel · intervals"
+      },
+      {
+        "j": 58,
+        "idea_id": "PPG",
+        "representation": "E4_BVP_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Empatica E4, optical channel · waveform at 25 Hz"
+      },
+      {
+        "j": 59,
+        "idea_id": "PPG",
+        "representation": "E4_PPG_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Empatica E4, optical channel · intervals"
+      },
+      {
+        "j": 60,
+        "idea_id": "PPG",
+        "representation": "E4_PPG_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Empatica E4, optical channel · waveform at 25 Hz"
+      },
+      {
+        "j": 61,
+        "idea_id": "PPG",
+        "representation": "E4_vendor_IBI_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Empatica E4 · device-reported interbeat intervals (IBI)"
+      },
+      {
+        "j": 62,
+        "idea_id": "PPG",
+        "representation": "GalaxyWatch_PPG_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Galaxy Watch, PPG · intervals"
+      },
+      {
+        "j": 63,
+        "idea_id": "PPG",
+        "representation": "GalaxyWatch_PPG_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Galaxy Watch, PPG · waveform at 25 Hz"
+      },
+      {
+        "j": 64,
+        "idea_id": "PPG",
+        "representation": "Green_interval",
+        "idea": "Optical pulse sensor",
+        "label": "PPG, green channel · intervals"
+      },
+      {
+        "j": 65,
+        "idea_id": "PPG",
+        "representation": "Green_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "PPG, green channel · waveform at 25 Hz"
+      },
+      {
+        "j": 66,
+        "idea_id": "PPG",
+        "representation": "PPG_finger_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Finger PPG · intervals"
+      },
+      {
+        "j": 67,
+        "idea_id": "PPG",
+        "representation": "PPG_interval",
+        "idea": "Optical pulse sensor",
+        "label": "PPG · intervals"
+      },
+      {
+        "j": 68,
+        "idea_id": "PPG",
+        "representation": "PPG_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "PPG · waveform at 25 Hz"
+      },
+      {
+        "j": 69,
+        "idea_id": "PPG",
+        "representation": "PPG_wrist_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Wrist PPG · intervals"
+      },
+      {
+        "j": 70,
+        "idea_id": "PPG",
+        "representation": "Red_interval",
+        "idea": "Optical pulse sensor",
+        "label": "PPG, red channel · intervals"
+      },
+      {
+        "j": 71,
+        "idea_id": "PPG",
+        "representation": "Red_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "PPG, red channel · waveform at 25 Hz"
+      },
+      {
+        "j": 72,
+        "idea_id": "PPG",
+        "representation": "ankle_provided_PPG_200_samples",
+        "idea": "Optical pulse sensor",
+        "label": "Optical waveform · ankle · 200-sample segment"
+      },
+      {
+        "j": 73,
+        "idea_id": "PPG",
+        "representation": "chest_provided_PPG_200_samples",
+        "idea": "Optical pulse sensor",
+        "label": "Optical waveform · chest · 200-sample segment"
+      },
+      {
+        "j": 74,
+        "idea_id": "PPG",
+        "representation": "head_provided_PPG_200_samples",
+        "idea": "Optical pulse sensor",
+        "label": "Optical waveform · head · 200-sample segment"
+      },
+      {
+        "j": 75,
+        "idea_id": "PPG",
+        "representation": "pleth_1_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 1 · intervals"
+      },
+      {
+        "j": 76,
+        "idea_id": "PPG",
+        "representation": "pleth_1_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 1 · waveform at 25 Hz"
+      },
+      {
+        "j": 77,
+        "idea_id": "PPG",
+        "representation": "pleth_2_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 2 · intervals"
+      },
+      {
+        "j": 78,
+        "idea_id": "PPG",
+        "representation": "pleth_2_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 2 · waveform at 25 Hz"
+      },
+      {
+        "j": 79,
+        "idea_id": "PPG",
+        "representation": "pleth_3_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 3 · intervals"
+      },
+      {
+        "j": 80,
+        "idea_id": "PPG",
+        "representation": "pleth_3_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 3 · waveform at 25 Hz"
+      },
+      {
+        "j": 81,
+        "idea_id": "PPG",
+        "representation": "pleth_4_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 4 · intervals"
+      },
+      {
+        "j": 82,
+        "idea_id": "PPG",
+        "representation": "pleth_4_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 4 · waveform at 25 Hz"
+      },
+      {
+        "j": 83,
+        "idea_id": "PPG",
+        "representation": "pleth_5_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 5 · intervals"
+      },
+      {
+        "j": 84,
+        "idea_id": "PPG",
+        "representation": "pleth_5_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 5 · waveform at 25 Hz"
+      },
+      {
+        "j": 85,
+        "idea_id": "PPG",
+        "representation": "pleth_6_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 6 · intervals"
+      },
+      {
+        "j": 86,
+        "idea_id": "PPG",
+        "representation": "pleth_6_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Optical channel 6 · waveform at 25 Hz"
+      },
+      {
+        "j": 87,
+        "idea_id": "PPG",
+        "representation": "ppg:finger_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Finger PPG · intervals"
+      },
+      {
+        "j": 88,
+        "idea_id": "PPG",
+        "representation": "ppg:finger_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Finger PPG · waveform at 25 Hz"
+      },
+      {
+        "j": 89,
+        "idea_id": "PPG",
+        "representation": "ppg:wrist_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Wrist PPG · intervals"
+      },
+      {
+        "j": 90,
+        "idea_id": "PPG",
+        "representation": "ppg:wrist_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Wrist PPG · waveform at 25 Hz"
+      },
+      {
+        "j": 91,
+        "idea_id": "PPG",
+        "representation": "provided_PPI_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Exported pulse intervals"
+      },
+      {
+        "j": 92,
+        "idea_id": "PPG",
+        "representation": "provided_column02_Max vpg_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 02 (Max vpg)"
+      },
+      {
+        "j": 93,
+        "idea_id": "PPG",
+        "representation": "provided_column03_Max vpg_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 03 (Max vpg)"
+      },
+      {
+        "j": 94,
+        "idea_id": "PPG",
+        "representation": "provided_column04_Max_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 04 (Max)"
+      },
+      {
+        "j": 95,
+        "idea_id": "PPG",
+        "representation": "provided_column05_Max_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 05 (Max)"
+      },
+      {
+        "j": 96,
+        "idea_id": "PPG",
+        "representation": "provided_column06_Min apg_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 06 (Min apg)"
+      },
+      {
+        "j": 97,
+        "idea_id": "PPG",
+        "representation": "provided_column07_Min apg_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 07 (Min apg)"
+      },
+      {
+        "j": 98,
+        "idea_id": "PPG",
+        "representation": "provided_column08_Int.tang_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 08 (Int.tang)"
+      },
+      {
+        "j": 99,
+        "idea_id": "PPG",
+        "representation": "provided_column09_Int.tang_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 09 (Int.tang)"
+      },
+      {
+        "j": 100,
+        "idea_id": "PPG",
+        "representation": "provided_column10_Max apg_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 10 (Max apg)"
+      },
+      {
+        "j": 101,
+        "idea_id": "PPG",
+        "representation": "provided_column11_Max apg_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 11 (Max apg)"
+      },
+      {
+        "j": 102,
+        "idea_id": "PPG",
+        "representation": "provided_column12_Min_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 12 (Min)"
+      },
+      {
+        "j": 103,
+        "idea_id": "PPG",
+        "representation": "provided_column13_Min_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Cleaned intervals · column 13 (Min)"
+      },
+      {
+        "j": 104,
+        "idea_id": "PPG",
+        "representation": "wrist_BVP_interval",
+        "idea": "Optical pulse sensor",
+        "label": "Wrist PPG · intervals"
+      },
+      {
+        "j": 105,
+        "idea_id": "PPG",
+        "representation": "wrist_BVP_wave_25Hz",
+        "idea": "Optical pulse sensor",
+        "label": "Wrist PPG · waveform at 25 Hz"
+      },
+      {
+        "j": 106,
+        "idea_id": "PPG",
+        "representation": "wrist_provided_PPG_200_samples",
+        "idea": "Optical pulse sensor",
+        "label": "Optical waveform · wrist · 200-sample segment"
+      },
+      {
+        "j": 107,
+        "idea_id": "RESP",
+        "representation": "IP_interval",
+        "idea": "Respiratory sensor",
+        "label": "Impedance pneumography · intervals"
+      },
+      {
+        "j": 108,
+        "idea_id": "RESP",
+        "representation": "IP_provided_annotation_index",
+        "idea": "Respiratory sensor",
+        "label": "Impedance pneumography · supplied annotation indices"
+      },
+      {
+        "j": 109,
+        "idea_id": "RESP",
+        "representation": "IP_wave_25Hz",
+        "idea": "Respiratory sensor",
+        "label": "Impedance pneumography · waveform at 25 Hz"
+      },
+      {
+        "j": 110,
+        "idea_id": "RESP",
+        "representation": "NASAL_interval",
+        "idea": "Respiratory sensor",
+        "label": "Nasal respiration · intervals"
+      },
+      {
+        "j": 111,
+        "idea_id": "RESP",
+        "representation": "NASAL_provided_annotation_index",
+        "idea": "Respiratory sensor",
+        "label": "Nasal respiration · supplied annotation indices"
+      },
+      {
+        "j": 112,
+        "idea_id": "RESP",
+        "representation": "NASAL_wave_25Hz",
+        "idea": "Respiratory sensor",
+        "label": "Nasal respiration · waveform at 25 Hz"
+      },
+      {
+        "j": 113,
+        "idea_id": "RESP",
+        "representation": "chest_RESP_interval",
+        "idea": "Respiratory sensor",
+        "label": "Chest respiratory sensor · intervals"
+      },
+      {
+        "j": 114,
+        "idea_id": "RESP",
+        "representation": "chest_RESP_wave_25Hz",
+        "idea": "Respiratory sensor",
+        "label": "Chest respiratory sensor · waveform at 25 Hz"
+      }
+    ],
+    "methods": [
+      {
+        "k": 1,
+        "id": "PE",
+        "name": "Permutation Entropy"
+      },
+      {
+        "k": 2,
+        "id": "DE",
+        "name": "Dispersion Entropy"
+      },
+      {
+        "k": 3,
+        "id": "SampEn",
+        "name": "Sample Entropy"
+      },
+      {
+        "k": 4,
+        "id": "FuzzyEn",
+        "name": "Fuzzy Entropy"
+      },
+      {
+        "k": 5,
+        "id": "MSE",
+        "name": "Multiscale Entropy"
+      },
+      {
+        "k": 6,
+        "id": "RCMDE",
+        "name": "Refined Composite Multiscale Dispersion Entropy"
+      }
+    ]
+  },
+  "fields": [
+    "i",
+    "j",
+    "k",
+    "status",
+    "analysis_cohort",
+    "duration",
+    "variant",
+    "scale",
+    "snr_db",
+    "sources",
+    "evaluations",
+    "observed_evaluations",
+    "finite",
+    "supported",
+    "technical",
+    "eligible",
+    "unknown_gate_evaluations",
+    "unknown_gate_fraction",
+    "observed_source_fraction_mean",
+    "observed_fraction_sources",
+    "observed_ci_low",
+    "observed_ci_high",
+    "observed_pooled_window_fraction",
+    "finite_source_fraction_mean",
+    "finite_fraction_sources",
+    "finite_ci_low",
+    "finite_ci_high",
+    "finite_pooled_window_fraction",
+    "supported_source_fraction_mean",
+    "supported_fraction_sources",
+    "supported_ci_low",
+    "supported_ci_high",
+    "supported_pooled_window_fraction",
+    "technical_source_fraction_mean",
+    "technical_fraction_sources",
+    "technical_ci_low",
+    "technical_ci_high",
+    "technical_pooled_window_fraction",
+    "eligible_source_fraction_mean",
+    "eligible_fraction_sources",
+    "eligible_ci_low",
+    "eligible_ci_high",
+    "eligible_pooled_window_fraction",
+    "mean_source_finite",
+    "sources_with_finite_value",
+    "mean_source_supported",
+    "sources_with_supported_value",
+    "mean_source_eligible",
+    "sources_with_eligible_value"
+  ],
+  "description": "Each row in records follows fields. A tensor coordinate (i,j,k) with no rows is uncomputed. The status is zero if no windows qualified under known conditions, unknown if no eligibility decision was available and positive if some windows qualified. Missing measures are null.",
+  "denominator": "evaluations counts the windows in the denominator for each condition. For scheduled analyses of RELAX this includes unobserved windows. observed_evaluations counts windows with observations. eligible_source_fraction_mean weights participants or source recordings equally. eligible_pooled_window_fraction weights windows equally. mean_source_eligible averages entropy across sources with eligible estimates, in the units of each estimator.",
+  "field_notes": {
+    "analysis_cohort": "Analysis stratum. Separate within-dataset development data and EDABE test data. Exploratory denotes the datasets analyzed with six estimator families.",
+    "duration": "Window duration in seconds, null for segments defined only in samples or events.",
+    "snr_db": "Signal-to-noise ratio in decibels, null if unspecified.",
+    "scale": "Coarse-graining factor in samples or events. Single-scale estimators use 1.",
+    "ci": "The ci_low and ci_high fields refer to confidence limits for a single condition.",
+    "ECG, PPG, EDA, HR, RESP, NOISE": "Electrocardiogram, photoplethysmogram, electrodermal activity, heart rate, respiration and noise control.",
+    "BVP, IBI, PPI": "Blood volume pulse, interbeat intervals and pulse-to-pulse intervals.",
+    "IP, GSR": "Impedance pneumography and galvanic skin response.",
+    "vpg, apg": "First and second derivatives of the photoplethysmogram.",
+    "HF": "Hugging Face subset in the WildPPG identifier.",
+    "null": "Missing or inapplicable value. Interpret together with the field and status."
+  }
+}

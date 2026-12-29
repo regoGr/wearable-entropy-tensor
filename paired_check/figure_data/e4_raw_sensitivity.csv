@@ -1,0 +1,25 @@
+dataset,output,coverage_threshold,n_eligible,n_accounted,source_mean_fraction
+UNIVERSE,Investigator-derived pulse intervals,0.6,9386,11468,0.8200852845854296
+UNIVERSE,Investigator-derived pulse intervals,0.8,9371,11468,0.8188690168276964
+UNIVERSE,Investigator-derived pulse intervals,0.9,9361,11468,0.8179007716357812
+UNIVERSE,Device-reported interbeat intervals,0.6,4594,11088,0.4073245201931371
+UNIVERSE,Device-reported interbeat intervals,0.8,2787,11088,0.2475923435624038
+UNIVERSE,Device-reported interbeat intervals,0.9,1721,11088,0.15119354580928385
+Wearable Exam Stress,Investigator-derived pulse intervals,0.6,2788,7374,0.38215484174942116
+Wearable Exam Stress,Investigator-derived pulse intervals,0.8,2779,7374,0.38095006560473
+Wearable Exam Stress,Investigator-derived pulse intervals,0.9,2766,7374,0.37922714628305887
+Wearable Exam Stress,Device-reported interbeat intervals,0.6,114,7374,0.014525253806329432
+Wearable Exam Stress,Device-reported interbeat intervals,0.8,26,7374,0.0032576901067662145
+Wearable Exam Stress,Device-reported interbeat intervals,0.9,12,7374,0.0015292413147433175
+GalaxyPPG,Investigator-derived pulse intervals,0.6,1476,1514,0.9745229848556461
+GalaxyPPG,Investigator-derived pulse intervals,0.8,1476,1514,0.9745229848556461
+GalaxyPPG,Investigator-derived pulse intervals,0.9,1476,1514,0.9745229848556461
+GalaxyPPG,Device-reported interbeat intervals,0.6,770,1514,0.5089647891025412
+GalaxyPPG,Device-reported interbeat intervals,0.8,548,1514,0.3624652836799942
+GalaxyPPG,Device-reported interbeat intervals,0.9,408,1514,0.26983896481957775
+Nurse Stress,Investigator-derived pulse intervals,0.6,43952,74776,0.5708732262878157
+Nurse Stress,Investigator-derived pulse intervals,0.8,43891,74776,0.5700496150832459
+Nurse Stress,Investigator-derived pulse intervals,0.9,43742,74776,0.5679275553070969
+Nurse Stress,Device-reported interbeat intervals,0.6,4428,74776,0.055309869264741886
+Nurse Stress,Device-reported interbeat intervals,0.8,1788,74776,0.021805839317654906
+Nurse Stress,Device-reported interbeat intervals,0.9,915,74776,0.011167078456840587

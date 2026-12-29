@@ -1,0 +1,26 @@
+Additional data sources for independent evaluation
+
+The source archives are outside this package. See transfer_inputs.json for expected archive names, direct links and checksums. Respect the terms of each repository and cite the original publications. The study reports aggregate results only. No attempts were made to identify participants or link person-level records across datasets.
+
+WRIST v1.0.0, D. Jarchi and A. Casson
+https://physionet.org/content/wrist/1.0.0/
+https://doi.org/10.3390/data2010001
+Original archive name wrist-ppg-during-exercise-1.0.0.zip
+
+IEEE Signal Processing Cup 2015, Z. Zhang, Z. Pi and B. Liu
+https://github.com/zhilinzhang/IEEE-SP-Cup-2015-PPG-Dataset
+https://doi.org/10.1109/TBME.2014.2359372
+Use competition_data.zip from the author's research repository. Retain the full original file and name the local copy SPCup2015_competition_data.zip. Use for academic research as specified in the original README.
+
+CapnoBase IEEE TBME Respiratory Rate Benchmark, W. Karlen, Borealis v1.1
+https://doi.org/10.5683/SP2/NLB8IT
+https://doi.org/10.1109/TBME.2013.2246160
+Use the 42 files ending in _8min.mat in a single zip named CapnoBase_42.zip. The Borealis API builds its zip on request. Verification uses the published checksum of every individual member, because the outer zip timestamp can change. Only the test procedure is applied to these cases.
+
+MIMIC PERform Datasets v2.0, P. H. Charlton, adult testing partition
+https://doi.org/10.5281/zenodo.15906524
+https://doi.org/10.1088/1361-6579/ac826d
+Use mimic_perform_test_a_wfdb.zip only. The archive contains the original license and attribution. Source waveforms are from the MIMIC-III Waveform Database, B. Moody et al., PhysioNet v1.0.
+https://doi.org/10.13026/c2607m
+https://doi.org/10.1038/sdata.2016.35
+https://opendatacommons.org/licenses/odbl/1-0/

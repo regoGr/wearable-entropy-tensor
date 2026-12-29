@@ -1,0 +1,201 @@
+{
+  "WRIST": {
+    "file": "wrist-ppg-during-exercise-1.0.0.zip",
+    "url": "https://physionet.org/content/wrist/1.0.0/",
+    "sha256": "cb854ddfceb7504845b36aab1bd09453d1172f748cb55f81879f166775322dc5",
+    "bytes": 52180873
+  },
+  "IEEE": {
+    "file": "SPCup2015_competition_data.zip",
+    "url": "https://raw.githubusercontent.com/zhilinzhang/IEEE-SP-Cup-2015-PPG-Dataset/main/competition_data.zip",
+    "sha256": "afb7b28972f5e07ca60dd65b1bb6c0c658f99e68d16acf6270c0cf06f679e638",
+    "bytes": 7922979
+  },
+  "CapnoBase": {
+    "file": "CapnoBase_42.zip",
+    "url": "https://borealisdata.ca/api/access/datafiles/141719,141451,141557,141714,141415,141502,141700,141664,141477,141498,141530,141541,141387,141574,141514,141673,141433,141505,141594,141455,141680,141490,141391,141601,141432,141410,141662,141643,141608,141713,141597,141609,141610,141517,141404,141639,141512,141434,141454,141606,141668,141419",
+    "sha256": "8183248672d20f790cf38e9e2c1caa69236ee5e4de9cf4d30d8c68924b763831",
+    "bytes": 27273444,
+    "doi": "10.5683/SP2/NLB8IT",
+    "version": "1.1",
+    "members": {
+      "0009_8min.mat": {
+        "id": 141719,
+        "md5": "d04ed36bfb3c0731bd2bff669c12ebca"
+      },
+      "0015_8min.mat": {
+        "id": 141451,
+        "md5": "776648660362cd4056b59d9f0eb30d4c"
+      },
+      "0016_8min.mat": {
+        "id": 141557,
+        "md5": "5a9a7fcc82af186bb40992d6817af052"
+      },
+      "0018_8min.mat": {
+        "id": 141714,
+        "md5": "b5d66e30fefbe59007a303d8f9b69878"
+      },
+      "0023_8min.mat": {
+        "id": 141415,
+        "md5": "c401044727891d547f88b2242e7acbd1"
+      },
+      "0028_8min.mat": {
+        "id": 141502,
+        "md5": "388053eea86ba0dec175d7db69932a2b"
+      },
+      "0029_8min.mat": {
+        "id": 141700,
+        "md5": "f57351a217d2124cb294ac3ac8426c11"
+      },
+      "0030_8min.mat": {
+        "id": 141664,
+        "md5": "036b77e8b9e39567f4e49cdf5f28b104"
+      },
+      "0031_8min.mat": {
+        "id": 141477,
+        "md5": "84f978aa2b91679a0dc3f2cd5c41736f"
+      },
+      "0032_8min.mat": {
+        "id": 141498,
+        "md5": "24b7d3aabdde3d2cad514aec56c067b3"
+      },
+      "0035_8min.mat": {
+        "id": 141530,
+        "md5": "9904dac90714c4723c9751daf6790355"
+      },
+      "0038_8min.mat": {
+        "id": 141541,
+        "md5": "f9adc5cfb3d6e9785e006ad911b5f2f6"
+      },
+      "0103_8min.mat": {
+        "id": 141387,
+        "md5": "7032aae14b97cbd762700dc006027ad8"
+      },
+      "0104_8min.mat": {
+        "id": 141574,
+        "md5": "1cf21ddd6598bb7c41d3e410d39b3937"
+      },
+      "0105_8min.mat": {
+        "id": 141514,
+        "md5": "c667d4bc22027c17a7df51f67e3581ce"
+      },
+      "0115_8min.mat": {
+        "id": 141673,
+        "md5": "f338327f3d8968a3d28501238a226a0c"
+      },
+      "0121_8min.mat": {
+        "id": 141433,
+        "md5": "880f6bb4f45b44a82d1f1374aca700c4"
+      },
+      "0122_8min.mat": {
+        "id": 141505,
+        "md5": "8b558589b5892dc22e76ee656266c596"
+      },
+      "0123_8min.mat": {
+        "id": 141594,
+        "md5": "2dfd7439da62e963c48bf382234b7aa3"
+      },
+      "0125_8min.mat": {
+        "id": 141455,
+        "md5": "f15e2fb2f1b75167f752aaa177a9f2c0"
+      },
+      "0127_8min.mat": {
+        "id": 141680,
+        "md5": "57dd7b0f7044147762102c0faed68615"
+      },
+      "0128_8min.mat": {
+        "id": 141490,
+        "md5": "648af9e588d95faba7ddcac0559a1687"
+      },
+      "0133_8min.mat": {
+        "id": 141391,
+        "md5": "472826fcd4de9bb2ae8ffa8b67067022"
+      },
+      "0134_8min.mat": {
+        "id": 141601,
+        "md5": "f5e9f076057cb6c61bfba6e6b5d86da7"
+      },
+      "0142_8min.mat": {
+        "id": 141432,
+        "md5": "1492722523c881cf231315d5cb008145"
+      },
+      "0147_8min.mat": {
+        "id": 141410,
+        "md5": "3eb033516ef13d717db8794c57fb3129"
+      },
+      "0148_8min.mat": {
+        "id": 141662,
+        "md5": "e9c70c91ff48e7cd8abcaa5d498dc4b1"
+      },
+      "0149_8min.mat": {
+        "id": 141643,
+        "md5": "3656b6ca4635f369b8c3237b5be9412b"
+      },
+      "0150_8min.mat": {
+        "id": 141608,
+        "md5": "06a3eb00be15f6769b9b3df08a5db6e7"
+      },
+      "0309_8min.mat": {
+        "id": 141713,
+        "md5": "a4bda37e3faa56fa0dcb5161ff98dcae"
+      },
+      "0311_8min.mat": {
+        "id": 141597,
+        "md5": "cd0c4fa982ca1f730925725e6db927b7"
+      },
+      "0312_8min.mat": {
+        "id": 141609,
+        "md5": "760137b4fa285ba0e4868528e332c68b"
+      },
+      "0313_8min.mat": {
+        "id": 141610,
+        "md5": "df20e3d41a8025e8b3a1504a796abc6b"
+      },
+      "0322_8min.mat": {
+        "id": 141517,
+        "md5": "51d363f9a3b7a3767bda11ec19616ebd"
+      },
+      "0325_8min.mat": {
+        "id": 141404,
+        "md5": "dce3e03c6f80e454bfd46ba19eb4a1b1"
+      },
+      "0328_8min.mat": {
+        "id": 141639,
+        "md5": "ebf0b95314524b75d36bd7a4b377cda2"
+      },
+      "0329_8min.mat": {
+        "id": 141512,
+        "md5": "db95aceb91dbea839deea6079faf2e70"
+      },
+      "0330_8min.mat": {
+        "id": 141434,
+        "md5": "9dafe56027aceeed60ae25a721f20c80"
+      },
+      "0331_8min.mat": {
+        "id": 141454,
+        "md5": "00d13ae8cf06a5d31733ab8caa5af879"
+      },
+      "0332_8min.mat": {
+        "id": 141606,
+        "md5": "d201cadf7a812c693e1c8bd631be3cc3"
+      },
+      "0333_8min.mat": {
+        "id": 141668,
+        "md5": "8eaf55234a868ac5a4ddb7ac9788b8e3"
+      },
+      "0370_8min.mat": {
+        "id": 141419,
+        "md5": "c117f92163373484e968bc34c14112fc"
+      }
+    }
+  },
+  "MIMIC": {
+    "file": "mimic_perform_test_a_wfdb.zip",
+    "url": "https://zenodo.org/records/15906524/files/mimic_perform_test_a_wfdb.zip?download=1",
+    "sha256": "daad26927b0895ea30329249238753f9537d0bacab1835a6e53f400730cf5703",
+    "bytes": 38910046,
+    "doi": "10.5281/zenodo.15906524",
+    "version": "2.0",
+    "md5": "a9d0f6025b0e51256dbcb38d56362b5c"
+  }
+}

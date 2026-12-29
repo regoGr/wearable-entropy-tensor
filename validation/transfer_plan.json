@@ -1,0 +1,31 @@
+{
+  "target": "Replication of permutation entropy (PE) and event-count comparisons across four datasets. Exploratory analysis of published physiological signals.",
+  "wrists": [
+    "WRIST v1.0.0, source of the fixed reference prediction",
+    "IEEE Signal Processing Cup 2015, 12 original exercise records, channel 1"
+  ],
+  "clinical": [
+    "CapnoBase 42 eight-minute cases with expert labels, all ages",
+    "MIMIC PERform Testing adult subset, 100 bedside records"
+  ],
+  "eligibility": "60 s complete non-overlapping windows aligned to record start, all intervals 0.30 to 2.00 s, 80% coverage, 30 consecutive ordinal triples, no gap bridging. Both endpoints within window. Chronological tie breaking. Use the WRIST detector settings on the native sampling grid of each recording.",
+  "reference": "ECG R annotations in WRIST and CapnoBase. WFDB XQRS on ECG in IEEE and MIMIC, an algorithmic comparator only. No BPM-based RR reconstruction.",
+  "baseline": "Use the median of participant medians of ECG-derived PE in eligible WRIST minutes as the fixed prediction in the three other datasets. For the within-dataset comparator, exclude each participant in turn in all four datasets.",
+  "measures": [
+    "Jointly eligible participants and windows",
+    "Participant mean of absolute PE error",
+    "Participant mean of error minus constant error, paired",
+    "Counts conditional on absolute PE difference <= 0.05 and absolute event discrepancy >= 10",
+    "Unconditional count discrepancy in all jointly eligible minutes",
+    "Participant bootstrap with 10000 replicates and seed 20261212. Do not pool cohorts."
+  ],
+  "checks": [
+    "Use second optical channel in IEEE",
+    "Expert-marked pulse peaks in CapnoBase",
+    "Compute both event series at 10 ms resolution",
+    "Drop tied triples",
+    "GQRS in datasets without ECG annotation",
+    "Replace ECG labels with XQRS on CapnoBase",
+    "Vary PE and event count cutoffs as in WRIST"
+  ]
+}

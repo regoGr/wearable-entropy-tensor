@@ -1,0 +1,147 @@
+{
+  "1": [
+    {
+      "name": "01_bidmc_1.0.0.zip",
+      "bytes": 217902224,
+      "sha256": "7c09847e8b9c9ad0005ad6f4041e887119e2ad9a745b6a63b1b394bd439f693b"
+    }
+  ],
+  "2": [
+    {
+      "name": "02_wfppg.zip",
+      "bytes": 384211698,
+      "sha256": "633b222edd8e04df5a16b2d139f4c6a17d41b69c06466b198cb9f4619e4d2dbc"
+    }
+  ],
+  "3": [
+    {
+      "name": "03_wearable.zip",
+      "bytes": 73121143,
+      "sha256": "afbff3e8e7230bdc765d0ccfc5c3460964021cdfefa8e351f8ad8f78a1b27c48"
+    }
+  ],
+  "4": [
+    {
+      "name": "04_wesad.zip",
+      "bytes": 2249444501,
+      "sha256": "5e15d2606adf16d819ba535c1786d92e94bae5ff5392f7ae01fb63f9938fd71c"
+    }
+  ],
+  "5": [
+    {
+      "name": "05_butqdb_1.0.0.zip",
+      "bytes": 2394096389,
+      "sha256": "a7089e68e971a2eff65c7c255a6b8440da420a7924c9a24767ee162ade2901df"
+    }
+  ],
+  "6": [
+    {
+      "name": "06_nstdb_1.0.0.zip",
+      "bytes": 70945297,
+      "sha256": "14a38a740c0a5f80eeec7e4352d7e0569cb3ca9692f7d0360b19342e1fa25332"
+    }
+  ],
+  "7": [
+    {
+      "name": "07_PTT_PPG_1.1.0.zip",
+      "bytes": 1471581889,
+      "sha256": "d394401c514222f40df467b49a2bbf6d687965f62863d7a86b446774dae84e50"
+    }
+  ],
+  "8": [
+    {
+      "name": "08_scientisst-move-biosignals_1.0.1.zip",
+      "bytes": 206596792,
+      "sha256": "bfc43816ca349ce88f4c7aa76de7db30dab2a8f890bb36f60c6480a4de9237ec"
+    }
+  ],
+  "9": [
+    {
+      "name": "09_EDABE.zip",
+      "bytes": 251497214,
+      "sha256": "a0b12a210264a7f8de6e5344de74f811095c6712a8c4ec789195c91c12cab19c"
+    }
+  ],
+  "10": [
+    {
+      "name": "10_MARSH.rar",
+      "bytes": 142835384,
+      "sha256": "89b64421203cb330f683a55f351220d5513ff7b1a5ccfad912ea2f037c0ee50c"
+    }
+  ],
+  "11": [
+    {
+      "name": "11_QoL_Stress.zip",
+      "bytes": 2192263,
+      "sha256": "01bd05de4d90dcd9c39f24c64d4234915b0440a75b07a469772a26085f43ad2a"
+    }
+  ],
+  "12": [
+    {
+      "name": "12_UNIVERSE_UN_101_to_UN_112.zip",
+      "bytes": 10215721272,
+      "sha256": "70eafc15853aa7a4f98326faf3d31094fafe7be341e8c1c2732b9a0b11383d6d"
+    },
+    {
+      "name": "12_UNIVERSE_UN_113_to_UN_124.zip",
+      "bytes": 10071192445,
+      "sha256": "f66be8c6c67e7923faf395005128529f83946bc6186c425482d38930d0627607"
+    }
+  ],
+  "13": [
+    {
+      "name": "13_wearable-exam-stress_1.0.0.zip",
+      "bytes": 85968624,
+      "sha256": "f9c0e488054d8653ba7c69177891359016ffc4b4946b376b022ce864bc257e58"
+    }
+  ],
+  "14": [
+    {
+      "name": "14_PPG_DaLiA.zip",
+      "bytes": 2865111320,
+      "sha256": "5772387956e34e2e2dc4c2ddbeb98cb70569d5112fa4c13ee98a17680b84a1f3"
+    }
+  ],
+  "15": [
+    {
+      "name": "15_GalaxyPPG.zip",
+      "bytes": 481594233,
+      "sha256": "3f69385eb9955dc239800bd87c0a51c12e545f16d9de4ef9572589bf41523975"
+    }
+  ],
+  "16": [
+    {
+      "name": "16_WildPPG_HF_subset.zip",
+      "bytes": 670387397,
+      "sha256": "0cd7d979915c4f7416f2106ee619afa1195c390397f94cac238e5c88fcf69e2f"
+    }
+  ],
+  "17": [
+    {
+      "name": "17_RELAXDataset.zip",
+      "bytes": 16488314067,
+      "sha256": "150c7c43584b9043f326fc8032371810b8fea7de0a24d75680dec93b5f951248"
+    }
+  ],
+  "18": [
+    {
+      "name": "18_Stress_dataset.zip",
+      "bytes": 1156939542,
+      "sha256": "86e7146cbb124f9b5e37bc5bd8fa63f8786379dfdb10dfc9fdc5fd6c41e63407"
+    }
+  ],
+  "19": [
+    {
+      "name": "19_BlueGreenPPG.rar",
+      "bytes": 40398474,
+      "sha256": "b1599f8fe10d668644dde33f184ca4ba19d860ce976e846da655d413219dc6c0"
+    }
+  ],
+  "20": [
+    {
+      "name": "20_YAAD_original.zip",
+      "bytes": 6539965,
+      "sha256": "3151504e2f6f40136e961ffc1bbbabc9bda11b5521e0b3704ae7ca053c9ca544"
+    }
+  ]
+}

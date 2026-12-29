@@ -1,0 +1,2 @@
+dataset,n_sources,n_accounted,n_eligible,pooled_fraction,source_mean_fraction,target_fraction,target_attainable,width_max,min_observed_fraction,min_templates,duration_s
+"EDABE v2, published Test",10,1087,388,0.35694572217111314,0.36238820931381566,0.7,False,0.2,0.5,3,60
